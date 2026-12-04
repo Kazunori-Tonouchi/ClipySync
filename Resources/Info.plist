@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ja</string>
+	<key>CFBundleExecutable</key>
+	<string>ClipySync</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.ClipySync</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>ClipySync</string>
+	<key>CFBundleDisplayName</key>
+	<string>ClipySync</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSFileProviderDomainUsageDescription</key>
+	<string>Clipyのスニペットを同期するため、iCloud Driveなどの同期フォルダを使います。</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>同期フォルダが書類フォルダの中にある場合に使います。</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>同期フォルダがデスクトップの中にある場合に使います。</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>同期の内容をClipyに反映するため、Clipyを一度終了して起動し直します。</string>
+</dict>
+</plist>

@@ -1,0 +1,7 @@
+# SwiftPM のビルド結果
+.build/
+.swiftpm/
+# build.sh で作るアプリ（./build.sh で作り直せる）
+build/
+# macOS
+.DS_Store
