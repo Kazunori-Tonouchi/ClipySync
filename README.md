@@ -1,7 +1,19 @@
-# ClipySync — Clipyのスニペットを2台のMacで同期するアプリ
+# ClipySync — Clipyのスニペットを別のMacと同期するアプリ
 
-メニューバーのアイコンから「今すぐ同期」を押すだけで、Clipyのスニペット（フォルダ・タイトル・本文・並び順・有効/無効）をほかのMacとそろえます。
-コピー履歴は同期しません。
+Mac用クリップボードアプリ **Clipy** のスニペットを、別のMacと同期するメニューバーアプリです。
+自宅と職場のMacなど、2台のMacで同じスニペットを使いたいときに使えます。
+
+- メニューバーのアイコンから「今すぐ同期」を押すだけで、Clipyのスニペットをもう1台のMacとそろえます。フォルダ・タイトル・本文・並び順・有効/無効も同期します。
+- iCloud Drive などの共有フォルダを使うので、ファイルを手で移したり、コマンドを打ったりする必要はありません。
+- コピー履歴は同期しません。
+
+> Clipyの公式アプリではありません。Clipyの開発元とは関係のない、個人が作ったアプリです。
+
+## ダウンロード
+
+**[最新版をダウンロード（ClipySync.zip）](https://github.com/Kazunori-Tonouchi/ClipySync/releases/latest)**
+
+ページ下の「Assets」にある `ClipySync.zip` をダウンロードし、ダブルクリックで展開すると `ClipySync.app` ができます。両方のMacに入れてください。
 
 ## 必要なもの
 
@@ -12,7 +24,7 @@
 ## 初回の準備（各Macで1回だけ）
 
 1. `ClipySync.app` を「アプリケーション」フォルダに入れて開きます。
-   - もう1台のMacで「開けません」と出た場合は、**システム設定 → プライバシーとセキュリティ** の下のほうにある「このまま開く」を押してください（Apple に登録していない自作アプリのため）。
+   - 「開けません」と出た場合は、**システム設定 → プライバシーとセキュリティ** の下のほうにある「このまま開く」を押してください（Apple に登録していない自作アプリのため）。
 2. メニューバーの ⟳ アイコン →「今すぐ同期」を押します。
    - 初回は確認の画面が出ます。件数を見て「同期する」を押してください。
    - iCloud Drive へのアクセス許可を求められたら「許可」を押してください。
@@ -51,6 +63,7 @@ Clipyを書き換える前に、そのMacのスニペットを毎回バックア
 - Clipyのアップデートでデータの形式が変わった場合は、何も書き換えずに止まります（「データ形式が想定と違う」と表示されます）。
 - Clipyの設定で「終了時に履歴を消去」をオンにしているMacでは、同期でClipyを再起動したときにコピー履歴が消えます。
 - 同期の最中にClipyでスニペットを編集しないでください。
+- 無保証です。ご自身の判断でお使いください（Clipyを書き換える前には、毎回バックアップを取ります）。
 
 ## データの置き場所
 
@@ -59,6 +72,10 @@ Clipyを書き換える前に、そのMacのスニペットを毎回バックア
 | 同期フォルダ（2台で共有） | `iCloud Drive/ClipySync/devices/`（各Macが自分のファイルだけを書く） |
 | このMacの同期状態 | `~/Library/Application Support/ClipySync/state.json` |
 | バックアップ | `~/Library/Application Support/ClipySync/Backups/` |
+
+## English
+
+ClipySync is a small macOS menu bar app that syncs your **Clipy** snippets (folders, titles, contents, order) between two Macs through a shared folder (iCloud Drive by default). Install it on both Macs and press "今すぐ同期" (Sync Now) on each one. Requires macOS 13+ and Clipy 1.4.x. The interface is in Japanese. This is an unofficial app, not affiliated with the Clipy project.
 
 ## 作り直す場合（開発者向け）
 
