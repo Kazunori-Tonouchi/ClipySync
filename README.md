@@ -75,7 +75,7 @@ Clipyを書き換える前に、そのMacのスニペットを毎回バックア
 
 ## English
 
-ClipySync is a small macOS menu bar app that syncs your **Clipy** snippets (folders, titles, contents, order) between two Macs through a shared folder (iCloud Drive by default). Install it on both Macs and press "今すぐ同期" (Sync Now) on each one. Requires macOS 13+ and Clipy 1.4.x. The interface is in Japanese. This is an unofficial app, not affiliated with the Clipy project.
+ClipySync is a small macOS menu bar app that syncs your **Clipy** snippets (folders, titles, contents, order) between two Macs through a shared folder (iCloud Drive by default). Install it on both Macs and press "今すぐ同期" (Sync Now) on each one. Requires macOS 13+ and Clipy 1.4.x. The interface is in Japanese. This is an unofficial app, not affiliated with the Clipy project. Released under the MIT License.
 
 ## 作り直す場合（開発者向け）
 
@@ -84,3 +84,7 @@ ClipySync is a small macOS menu bar app that syncs your **Clipy** snippets (fold
 swift test        # 同期の自動テスト
 build/ClipySync.app/Contents/MacOS/ClipySync --dry-run   # 何も書き換えずに、同期したら何が起きるかを表示
 ```
+
+## ライセンス
+
+[MIT License](LICENSE) です。著作権表示とライセンス文を残せば、自由に使用・改造・再配布できます。
